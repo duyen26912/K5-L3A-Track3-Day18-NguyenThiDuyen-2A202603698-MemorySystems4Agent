@@ -3,7 +3,7 @@
 **Họ tên:** Nguyễn Thị Duyên \
 **MSSV:** 2A202603698 \
 **Repo:** https://github.com/duyen26912/K5-L3A-Track3-Day18-NguyenThiDuyen-2A202603698-MemorySystems4Agent \
-**Commit đã chạy:** `[điền kết quả của git rev-parse --short HEAD sau khi commit]` \
+**Commit đã chạy:** `28fd63b` \
 **Môi trường:** Windows, Python 3.11, chạy offline (`lab/config/requirements.txt`).
 
 Cách tái hiện (từ root repo):
